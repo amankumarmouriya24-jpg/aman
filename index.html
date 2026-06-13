@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Budget Trip Planner | Home{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Trip planning made practical</p>
+    <h1>Build a budget-friendly itinerary in minutes.</h1>
+    <p>Compare affordable destinations, estimate total expenses, and turn your travel dates into a simple day-by-day plan.</p>
+    <a class="button primary" href="{{ url_for('planner') }}">Start planning</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-heading">
+    <p class="eyebrow">Popular picks</p>
+    <h2>Affordable destinations</h2>
+  </div>
+  <div class="card-grid">
+    {% for destination in destinations %}
+    <article class="card">
+      <div>
+        <h3>{{ destination.name }}</h3>
+        <p class="muted">{{ destination.region }}</p>
+        <p>{{ destination.summary }}</p>
+      </div>
+      <dl class="mini-stats">
+        <div>
+          <dt>Daily</dt>
+          <dd>₹{{ destination.daily_cost }}</dd>
+        </div>
+        <div>
+          <dt>Season</dt>
+          <dd>{{ destination.best_season }}</dd>
+        </div>
+      </dl>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
+

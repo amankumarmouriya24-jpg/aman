@@ -1,0 +1,24 @@
+[
+  {
+    "destination": "Jaipur",
+    "name": "Moustache Jaipur",
+    "type": "Hostel",
+    "price": 700,
+    "note": "Good for solo travelers and budget groups."
+  },
+  {
+    "destination": "Goa",
+    "name": "The Hosteller Goa",
+    "type": "Hostel",
+    "price": 900,
+    "note": "Useful for beach access and meeting other travelers."
+  },
+  {
+    "destination": "Rishikesh",
+    "name": "Zostel Rishikesh",
+    "type": "Hostel",
+    "price": 800,
+    "note": "Popular for backpackers and long stays."
+  }
+]
+

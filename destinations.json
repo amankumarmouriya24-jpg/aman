@@ -1,0 +1,81 @@
+[
+  {
+    "name": "Jaipur",
+    "slug": "jaipur",
+    "region": "Rajasthan, India",
+    "daily_cost": 2200,
+    "transport_cost": 1600,
+    "best_season": "October to March",
+    "summary": "Historic forts, colorful markets, rooftop cafes, and excellent budget stays.",
+    "activities": [
+      {
+        "title": "Amber Fort and old city walk",
+        "description": "Start early at Amber Fort, then explore Hawa Mahal and nearby bazaars.",
+        "tip": "Use shared autos inside the old city to keep local travel cheap."
+      },
+      {
+        "title": "City Palace and Jantar Mantar",
+        "description": "Spend the day around Jaipur's central heritage zone and end with street food.",
+        "tip": "Buy combined tickets where available for better value."
+      },
+      {
+        "title": "Nahargarh sunset",
+        "description": "Visit Albert Hall Museum, shop for block prints, then watch sunset from Nahargarh.",
+        "tip": "Share a cab for the hill route if traveling with friends."
+      }
+    ]
+  },
+  {
+    "name": "Goa",
+    "slug": "goa",
+    "region": "Goa, India",
+    "daily_cost": 2800,
+    "transport_cost": 2400,
+    "best_season": "November to February",
+    "summary": "Beaches, seafood, scooter rides, old churches, and relaxed backpacker stays.",
+    "activities": [
+      {
+        "title": "North Goa beach loop",
+        "description": "Visit Anjuna, Vagator, and Chapora Fort with flexible beach time.",
+        "tip": "Rent a scooter only if you are comfortable with local traffic."
+      },
+      {
+        "title": "Old Goa and Fontainhas",
+        "description": "Explore Basilica of Bom Jesus, Se Cathedral, and Panjim's Latin Quarter.",
+        "tip": "Public buses are slow but very inexpensive."
+      },
+      {
+        "title": "South Goa reset",
+        "description": "Take a quieter day around Colva, Benaulim, or Palolem.",
+        "tip": "Stay near the beach you plan to visit most often."
+      }
+    ]
+  },
+  {
+    "name": "Rishikesh",
+    "slug": "rishikesh",
+    "region": "Uttarakhand, India",
+    "daily_cost": 1900,
+    "transport_cost": 1800,
+    "best_season": "September to April",
+    "summary": "River views, cafes, yoga, short hikes, rafting, and affordable hostels.",
+    "activities": [
+      {
+        "title": "Laxman Jhula and river cafes",
+        "description": "Walk across the bridges, visit riverside temples, and relax at a Ganga-view cafe.",
+        "tip": "Choose cafes away from the main bridge for calmer prices."
+      },
+      {
+        "title": "Waterfall hike",
+        "description": "Take a short hike to nearby waterfalls and return for evening aarti.",
+        "tip": "Carry water and start before the afternoon heat."
+      },
+      {
+        "title": "Rafting or yoga morning",
+        "description": "Pick a rafting session in season or join a beginner yoga class.",
+        "tip": "Compare licensed rafting operators before booking."
+      }
+    ]
+  }
+]
+

@@ -1,0 +1,20 @@
+[
+  {
+    "route": "Delhi to Jaipur",
+    "mode": "Train or bus",
+    "price": 450,
+    "duration": "4 to 6 hours"
+  },
+  {
+    "route": "Mumbai to Goa",
+    "mode": "Train or bus",
+    "price": 900,
+    "duration": "9 to 12 hours"
+  },
+  {
+    "route": "Delhi to Rishikesh",
+    "mode": "Bus or train plus local cab",
+    "price": 650,
+    "duration": "5 to 8 hours"
+  }
+]

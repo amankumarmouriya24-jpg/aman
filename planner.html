@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Plan Your Trip{% endblock %}
+
+{% block content %}
+<section class="section planner-layout">
+  <div>
+    <p class="eyebrow">Planner</p>
+    <h1>Tell us your trip basics.</h1>
+    <p class="muted">Choose a destination, trip duration, number of travelers, and comfort level. The app will estimate the budget and create a sample itinerary.</p>
+  </div>
+
+  <form class="planner-form" method="post">
+    <label>
+      Destination
+      <select name="destination" required>
+        {% for destination in destinations %}
+        <option value="{{ destination.slug }}">{{ destination.name }} - {{ destination.region }}</option>
+        {% endfor %}
+      </select>
+    </label>
+
+    <label>
+      Days
+      <input type="number" name="days" min="1" max="21" value="3" required>
+    </label>
+
+    <label>
+      Travelers
+      <input type="number" name="travelers" min="1" max="12" value="2" required>
+    </label>
+
+    <fieldset>
+      <legend>Travel style</legend>
+      <label class="radio-row"><input type="radio" name="style" value="budget"> Budget</label>
+      <label class="radio-row"><input type="radio" name="style" value="comfort" checked> Comfort</label>
+      <label class="radio-row"><input type="radio" name="style" value="premium"> Premium</label>
+    </fieldset>
+
+    <button class="button primary" type="submit">Generate itinerary</button>
+  </form>
+</section>
+{% endblock %}
+

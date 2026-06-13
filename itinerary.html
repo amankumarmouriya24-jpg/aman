@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}{{ destination.name }} Itinerary{% endblock %}
+
+{% block content %}
+<section class="section result-header">
+  <div>
+    <p class="eyebrow">Your plan</p>
+    <h1>{{ days }} days in {{ destination.name }}</h1>
+    <p class="muted">{{ travelers }} traveler{{ "" if travelers == 1 else "s" }} · {{ style|title }} style · Best season: {{ destination.best_season }}</p>
+  </div>
+  <aside class="budget-panel">
+    <span>Total estimate</span>
+    <strong>₹{{ budget.total }}</strong>
+  </aside>
+</section>
+
+<section class="section budget-grid">
+  <article class="stat-card">
+    <span>Stay, food, activities</span>
+    <strong>₹{{ budget.daily }}</strong>
+  </article>
+  <article class="stat-card">
+    <span>Transport</span>
+    <strong>₹{{ budget.transport }}</strong>
+  </article>
+  <article class="stat-card">
+    <span>10% buffer</span>
+    <strong>₹{{ budget.buffer }}</strong>
+  </article>
+</section>
+
+<section class="section">
+  <div class="section-heading">
+    <p class="eyebrow">Itinerary</p>
+    <h2>Day-by-day plan</h2>
+  </div>
+  <div class="timeline">
+    {% for item in itinerary %}
+    <article class="timeline-item">
+      <span>Day {{ item.day }}</span>
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.description }}</p>
+      <p class="tip">{{ item.tip }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
+
